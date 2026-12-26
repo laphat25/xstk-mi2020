@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn thi XSTK MI2020</title>
+<meta name="claude:search" content="Trang ôn thi cuối kỳ môn Xác suất thống kê mã MI2020 (HUST). Có 22 dạng bài với phương pháp giải và lời giải chi tiết, 10 đề thi thử tự luận 90 phút có đồng hồ, tự chấm theo thang điểm từng bước, bảng công thức và công cụ tra giá trị tới hạn. Nền tối dịu mắt với chữ ngà, có nút chuyển sang nền sáng kiểu giấy ô ly. Kiểu trang luyện đề, ngân hàng bài tập.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* nền đã chọn, mặc định là tối; đặt trước khi vẽ để không chớp sáng */
+{ let m = 'toi'; try { m = localStorage.getItem('xstk.mau') || m; } catch {} document.documentElement.dataset.mau = m; }</script>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Patrick+Hand&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="top">
+  <a class="ten" href="#trang-chu">Xác suất thống kê MI2020</a>
+  <nav aria-label="Mục chính">
+    <a href="#dang-bai">Dạng bài</a>
+    <a href="#thi-thu">Thi thử</a>
+    <a href="#cong-thuc">Công thức</a>
+    <a href="#tra-bang">Tra bảng</a>
+  </nav>
+  <button type="button" id="mau">Nền sáng</button>
+</header>
+<main id="app" tabindex="-1"><p class="band">Đang tải bài tập…</p></main>
+<footer class="band">
+  <p>Đề bài và lời giải trên trang này được soạn mới theo các dạng thường gặp, không phải đề gốc của trường. Đáp số được tính bằng máy và làm tròn đến 4 chữ số thập phân. Tiến độ và bài làm lưu ngay trong trình duyệt bạn đang dùng.</p>
+</footer>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="data/dang.js"></script>
+<script src="data/de.js"></script>
+<script src="js/thongke.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
